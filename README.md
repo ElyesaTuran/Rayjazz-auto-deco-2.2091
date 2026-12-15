@@ -9,3 +9,6 @@ The GitHub Actions workflow is configured for Android 64-bit so the resulting `.
 ## Status
 
 The standalone trigger-string tests pass for all eight themes. This does not by itself verify Geode SDK/API compatibility or in-game behavior. Those checks depend on the Android build and subsequent testing in Geometry Dash.
+
+
+A new commit triggers the Android64 build workflow.
